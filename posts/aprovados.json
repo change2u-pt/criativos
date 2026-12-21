@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-21T19:35:00+00:00",
+ "atualizado_em": "2026-12-21T20:53:36+00:00",
  "conta_instagram": "@change2u.gt",
  "pagina_facebook_id": "1390310047493825",
  "nota": "Só posts aprovados pelo dono. Agendar cada um na data e hora indicadas (hora de Lisboa). Stories não levam legenda. Reels: usar o campo «video».",
@@ -43,6 +43,21 @@
    ],
    "aprovado_em": "2026-12-21T12:38:34.918Z",
    "pasta": "2026-12-23-carrossel-3-numeros"
+  },
+  {
+   "id": "2026-12-24-0900-story-24-dezembro",
+   "data": "2026-12-24",
+   "hora": "09:00",
+   "fuso": "Europe/Lisbon",
+   "formato": "STORY",
+   "redes": "Instagram + Facebook",
+   "titulo": "Story: 24 de dezembro — anúncio do reel de Natal",
+   "legenda": "",
+   "imagens": [
+    "https://change2u-pt.github.io/criativos/posts/2026-12-24-story-24-dezembro/1.jpg"
+   ],
+   "aprovado_em": "2026-12-21T20:47:31.820Z",
+   "pasta": "2026-12-24-story-24-dezembro"
   },
   {
    "id": "2026-12-24-1230-reel-natal",
