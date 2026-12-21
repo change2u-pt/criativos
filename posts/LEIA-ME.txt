@@ -1,0 +1,10 @@
+Posts aprovados pelo dono para publicar na Meta (Instagram @change2u.gt e página de Facebook 1390310047493825).
+
+Cada pasta AAAA-MM-DD-nome tem tudo o que é preciso:
+  1.jpg, 2.jpg, ...  imagens pela ordem dos slides (carrosséis e stories)
+  reel.mp4           vídeo (reels)
+  legenda.txt        legenda exata a publicar (vazia nos stories: os stories não levam legenda)
+
+A lista com a data e a hora de cada publicação (hora de Lisboa) está em aprovados.json.
+Publicar só as pastas que estão em aprovados.json. A pasta 2026-12-20-cartao-scan já foi publicada;
+a 2026-12-21-story-anuncios-natal ficou fora porque a hora (21/12 18:30) já passou.
