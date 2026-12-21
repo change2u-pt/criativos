@@ -2,7 +2,7 @@
  "atualizado_em": "2026-12-21T19:35:00+00:00",
  "conta_instagram": "@change2u.gt",
  "pagina_facebook_id": "1390310047493825",
- "nota": "Só posts aprovados pelo dono. Agendar cada um na data e hora indicadas (hora de Lisboa). Stories não levam legenda.",
+ "nota": "Só posts aprovados pelo dono. Agendar cada um na data e hora indicadas (hora de Lisboa). Stories não levam legenda. Reels: usar o campo «video».",
  "posts": [
   {
    "id": "2026-12-22-1900-carrossel-natal-ano-novo",
@@ -43,6 +43,20 @@
    ],
    "aprovado_em": "2026-12-21T12:38:34.918Z",
    "pasta": "2026-12-23-carrossel-3-numeros"
+  },
+  {
+   "id": "2026-12-24-1230-reel-natal",
+   "pasta": "2026-12-24-natal-pastelaria-rosa",
+   "data": "2026-12-24",
+   "hora": "12:30",
+   "fuso": "Europe/Lisbon",
+   "formato": "REEL",
+   "redes": "Instagram + Facebook",
+   "titulo": "Reel de Natal «Pastelaria Rosa»",
+   "legenda": "🎄 24 de dezembro. A montra cheia, a loja vazia.\n\nA D. Rosa tinha o melhor bolo-rei do bairro… mas ninguém sabia.\nBastou mostrá-lo às pessoas certas, ali a poucos metros, e o Natal encheu-se de clientes. ✨\n\nÉ isto que fazemos pelos pequenos negócios: anúncios no Facebook e Instagram para quem está mesmo perto e quer comprar.\n\nFeliz Natal de toda a equipa Change2u — o teu parceiro. 🎅\n\n👉 Comenta GT e fazemos-te um diagnóstico gratuito.\n🌐 change2u.pt | 📲 @change2u.gt\n\n*História ilustrativa.\n\n#Natal #PequenosNegocios #ComercioLocal #MetaAds #TrafegoPago #Change2u",
+   "imagens": [],
+   "video": "https://change2u-pt.github.io/criativos/posts/2026-12-24-natal-pastelaria-rosa/reel.mp4",
+   "aprovado_em": "2026-12-15"
   },
   {
    "id": "2026-12-25-1100-story-feliz-natal",
