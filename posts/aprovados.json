@@ -1,9 +1,23 @@
 {
- "atualizado_em": "2026-12-21T20:53:36+00:00",
+ "atualizado_em": "2026-12-22T09:07:53+00:00",
  "conta_instagram": "@change2u.gt",
  "pagina_facebook_id": "1390310047493825",
  "nota": "Só posts aprovados pelo dono. Agendar cada um na data e hora indicadas (hora de Lisboa). Stories não levam legenda. Reels: usar o campo «video».",
  "posts": [
+  {
+   "id": "2026-12-22-1230-reel-diagnostico-20min",
+   "pasta": "2026-12-22-reel-diagnostico-20min",
+   "data": "2026-12-22",
+   "hora": "12:30",
+   "fuso": "Europe/Lisbon",
+   "formato": "REEL",
+   "redes": "Instagram + Facebook",
+   "titulo": "Nos bastidores: os primeiros 20 minutos de um diagnóstico",
+   "legenda": "Isto é o que fazemos nos primeiros 20 minutos, antes de gastares 1 € em anúncios. ⏱️\n\nMinuto 1: o que vendes e quanto vale um cliente para ti.\nMinuto 5: quem compra mesmo.\nMinuto 10: o que já tentaste.\nMinuto 15: quanto podes pagar por cliente sem perder dinheiro.\nMinuto 20: sais com um plano. Público certo, criativo certo, mensagem certa.\n\nSem fidelização e com a conta sempre tua. Como parceiros, não como mais uma agência.\n\nEm que minuto é que o teu negócio ficava preso? Responde com 1, 5, 10 ou 15 👇\nComenta GT e marcamos os teus 20 minutos de diagnóstico gratuito.\n\nchange2u.pt · @change2u.gt\n\n#GestaoDeTrafego #MetaAds #change2u",
+   "imagens": [],
+   "video": "https://change2u-pt.github.io/criativos/posts/2026-12-22-reel-diagnostico-20min/reel.mp4",
+   "aprovado_em": "2026-12-22T09:05:18.290Z"
+  },
   {
    "id": "2026-12-22-1900-carrossel-natal-ano-novo",
    "data": "2026-12-22",
@@ -43,6 +57,20 @@
    ],
    "aprovado_em": "2026-12-21T12:38:34.918Z",
    "pasta": "2026-12-23-carrossel-3-numeros"
+  },
+  {
+   "id": "2026-12-23-1830-reel-pov-23-dezembro",
+   "pasta": "2026-12-23-reel-pov-23-dezembro",
+   "data": "2026-12-23",
+   "hora": "18:30",
+   "fuso": "Europe/Lisbon",
+   "formato": "REEL",
+   "redes": "Instagram + Facebook",
+   "titulo": "Reel: POV 23 de dezembro — a rua cheia, a loja nem tanto",
+   "legenda": "POV: 23 de dezembro. 🎄\n\nA rua está cheia. A tua loja, nem tanto.\nTinhas exatamente o que procuravam… mas ninguém sabia.\n\nNão é falta de clientes. É falta de quem os traga até ti.\n\nEm modo GT: público certo, mensagem certa, criativo que para o scroll.\n\nJá te aconteceu? Responde com 🙈 ou 🙋 nos comentários.\nComenta GT para o diagnóstico gratuito de 20 min. O teu parceiro em anúncios.\n\nchange2u.pt · @change2u.gt\n\n#GestaoDeTrafego #MetaAds #change2u",
+   "imagens": [],
+   "video": "https://change2u-pt.github.io/criativos/posts/2026-12-23-reel-pov-23-dezembro/reel.mp4",
+   "aprovado_em": "2026-12-22T09:05:33.268Z"
   },
   {
    "id": "2026-12-24-0900-story-24-dezembro",
@@ -104,6 +132,20 @@
    "pasta": "2026-12-25-story-melhor-presente"
   },
   {
+   "id": "2026-12-26-1000-reel-padaria",
+   "pasta": "2026-12-26-reel-padaria",
+   "data": "2026-12-26",
+   "hora": "10:00",
+   "fuso": "Europe/Lisbon",
+   "formato": "REEL",
+   "redes": "Instagram + Facebook",
+   "titulo": "\"Ia desligar os anúncios hoje\" — a história da padaria",
+   "legenda": "\"Ia desligar os anúncios hoje.\" 📱\n\nO Natal passou e a tentação é carregar em Pausar. Mas o problema é o anúncio… ou o que vem antes dele?\n\nEm 20 minutos de diagnóstico fazemos 3 perguntas:\n• Para quem é o anúncio?\n• O que diz nos primeiros segundos?\n• Para onde vai quem clica?\n\nAntes de desligares, faz estas 3 perguntas. Se alguma ficar sem resposta, é aí que está o dinheiro perdido.\n\nQual das 3 te deixou a pensar? Responde nos comentários 👇\nComenta GT e fazemos o teu diagnóstico gratuito de 20 min. Como parceiros, sem fidelização.\n\nchange2u.pt · @change2u.gt\n\n#GestaoDeTrafego #MetaAds #change2u",
+   "imagens": [],
+   "video": "https://change2u-pt.github.io/criativos/posts/2026-12-26-reel-padaria/reel.mp4",
+   "aprovado_em": "2026-12-22T09:06:02.145Z"
+  },
+  {
    "id": "2026-12-26-1830-story-3-perguntas",
    "data": "2026-12-26",
    "hora": "18:30",
@@ -138,6 +180,20 @@
    ],
    "aprovado_em": "2026-12-21T12:38:52.887Z",
    "pasta": "2026-12-27-carrossel-5-perguntas-2027"
+  },
+  {
+   "id": "2026-12-27-1830-reel-janeiro-mes-morto",
+   "pasta": "2026-12-27-reel-janeiro-mes-morto",
+   "data": "2026-12-27",
+   "hora": "18:30",
+   "fuso": "Europe/Lisbon",
+   "formato": "REEL",
+   "redes": "Instagram + Facebook",
+   "titulo": "Reel: Janeiro é mês morto?",
+   "legenda": "Janeiro é mês morto? 🥶\n\nPara quem desliga os anúncios, sim.\nOs clientes não desaparecem. Só deixam de te ver.\nQuando muitos param, sobra espaço para quem continua.\n\nComeça 2027 com um plano, não com um palpite.\n\nE tu, vais continuar em janeiro? Responde SIM ou NÃO 👇\nComenta GT para o diagnóstico gratuito de 20 min. O teu parceiro em anúncios.\n\nchange2u.pt · @change2u.gt\n\n#GestaoDeTrafego #MetaAds #change2u",
+   "imagens": [],
+   "video": "https://change2u-pt.github.io/criativos/posts/2026-12-27-reel-janeiro-mes-morto/reel.mp4",
+   "aprovado_em": "2026-12-22T09:05:38.415Z"
   }
  ]
 }
