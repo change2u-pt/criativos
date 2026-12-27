@@ -1,8 +1,8 @@
 {
- "atualizado_em": "2026-12-27T19:10:26+00:00",
+ "atualizado_em": "2026-12-27T20:37:37+00:00",
  "conta_instagram": "@change2u.gt",
  "pagina_facebook_id": "1390310047493825",
- "nota": "Só posts aprovados pelo dono. Agendar cada um na data e hora indicadas (hora de Lisboa). Stories não levam legenda. Reels: usar o campo «video». Se houver «legenda_facebook», usar essa no Facebook e «legenda» no Instagram. «versao»: 2 = imagens trocadas a 27/12 à noite; substituir as que já estavam agendadas.",
+ "nota": "Só posts aprovados pelo dono. Agendar cada um na data e hora indicadas (hora de Lisboa). Stories não levam legenda. Reels: usar o campo «video». Se houver «legenda_facebook», usar essa no Facebook e «legenda» no Instagram. «versao»: 2 = imagens trocadas a 27/12 à noite; substituir as que já estavam agendadas. «anuncios_pagos»: só para campanhas pagas; NÃO publicar nem agendar no perfil.",
  "posts": [
   {
    "id": "2026-12-27-1830-reel-janeiro-mes-morto",
@@ -204,6 +204,26 @@
    ],
    "aprovado_em": "2026-12-27T19:10:26.296Z",
    "versao": 2
+  }
+ ],
+ "anuncios_pagos": [
+  {
+   "id": "2027-01-05-anuncio-telejornal-whatsapp",
+   "pasta": "2027-01-05-anuncio-telejornal-whatsapp",
+   "formato": "ANÚNCIO (vídeo vertical 9:16, 35 s)",
+   "publicar_no_perfil": false,
+   "titulo": "Telejornal: o teu WhatsApp não tocou?",
+   "objetivo": "Leads com formulário",
+   "data_inicio": "2027-01-05",
+   "data_fim": "2027-01-09",
+   "fuso": "Europe/Lisbon",
+   "orcamento_total_eur": 19.19,
+   "redes": "Instagram + Facebook",
+   "legenda": "Zero mensagens no WhatsApp? Likes não pagam contas. Como parceira, a Change2u cria campanhas para quem compra e traz leads diretos para o teu WhatsApp. Diagnóstico gratuito de 20 minutos, sem compromisso. Manda mensagem ou fala connosco no WhatsApp: 912 025 060. change2u.pt @change2u.gt",
+   "video": "https://change2u-pt.github.io/criativos/posts/2027-01-05-anuncio-telejornal-whatsapp/reel.mp4",
+   "capa": "https://change2u-pt.github.io/criativos/posts/2027-01-05-anuncio-telejornal-whatsapp/capa.jpg",
+   "nota": "Substitui o reel-v11.mp4: não usar o antigo. 19,19 € é o total da campanha, não por dia. Não publicar no perfil sem nova aprovação do dono.",
+   "aprovado_em": "2026-12-27T20:37:37+00:00"
   }
  ]
 }
