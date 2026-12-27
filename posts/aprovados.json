@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-27T17:34:26+00:00",
+ "atualizado_em": "2026-12-27T17:40:39+00:00",
  "conta_instagram": "@change2u.gt",
  "pagina_facebook_id": "1390310047493825",
  "nota": "Só posts aprovados pelo dono. Agendar cada um na data e hora indicadas (hora de Lisboa). Stories não levam legenda. Reels: usar o campo «video».",
@@ -19,6 +19,43 @@
    "aprovado_em": "2026-12-22T09:05:38.415Z"
   },
   {
+   "id": "2026-12-28-0800-carrossel-janeiro-comeca-antes-de-janeiro",
+   "pasta": "2026-12-28-carrossel-janeiro-comeca-antes-de-janeiro",
+   "data": "2026-12-28",
+   "hora": "08:00",
+   "fuso": "Europe/Lisbon",
+   "formato": "CARROSSEL",
+   "redes": "Instagram + Facebook",
+   "titulo": "Janeiro começa antes de janeiro: 3 números",
+   "legenda": "Janeiro começa antes de janeiro. 📅\n\nAntes de gastares 1 € em anúncios, há 3 números que tens de saber:\n1. Quanto vale um cliente para ti (não é uma venda, é o que compra ao longo do ano).\n2. Quanto podes pagar por uma conversa no WhatsApp sem perder dinheiro.\n3. Quantas conversas precisas por semana para chegar à tua meta.\n\nSem estes números, o orçamento é um palpite. Por isso o nosso diagnóstico começa aqui: primeiro os números do teu negócio, depois o orçamento. Primeira campanha em até 7 dias, com condições.\n\nManda mensagem no WhatsApp 912 025 060, diz o que vendes, a tua cidade e a tua maior dificuldade. Diagnóstico gratuito de 20 min.\nComo parceiros, só gestão de tráfego pago, sem fidelização.\n\nchange2u.pt · @change2u.gt\n\n#GestaoDeTrafego #NegociosLocais #MetaAds #change2u",
+   "imagens": [
+    "https://change2u-pt.github.io/criativos/posts/2026-12-28-carrossel-janeiro-comeca-antes-de-janeiro/1.jpg",
+    "https://change2u-pt.github.io/criativos/posts/2026-12-28-carrossel-janeiro-comeca-antes-de-janeiro/2.jpg",
+    "https://change2u-pt.github.io/criativos/posts/2026-12-28-carrossel-janeiro-comeca-antes-de-janeiro/3.jpg",
+    "https://change2u-pt.github.io/criativos/posts/2026-12-28-carrossel-janeiro-comeca-antes-de-janeiro/4.jpg",
+    "https://change2u-pt.github.io/criativos/posts/2026-12-28-carrossel-janeiro-comeca-antes-de-janeiro/5.jpg",
+    "https://change2u-pt.github.io/criativos/posts/2026-12-28-carrossel-janeiro-comeca-antes-de-janeiro/6.jpg"
+   ],
+   "aprovado_em": "2026-12-27T16:52:04.285Z"
+  },
+  {
+   "id": "2026-12-28-0830-story-bastidores-3-numeros",
+   "pasta": "2026-12-28-story-bastidores-3-numeros",
+   "data": "2026-12-28",
+   "hora": "08:30",
+   "fuso": "Europe/Lisbon",
+   "formato": "STORY",
+   "redes": "Instagram + Facebook",
+   "titulo": "Story: Bastidores do carrossel do dia",
+   "legenda": "",
+   "imagens": [
+    "https://change2u-pt.github.io/criativos/posts/2026-12-28-story-bastidores-3-numeros/1.jpg"
+   ],
+   "aprovado_em": "2026-12-27T16:52:25.534Z",
+   "sticker_link": "https://wa.me/351912025060?text=Ol%C3%A1!%20Quero%20o%20diagn%C3%B3stico%20gratuito%20de%2020%20minutos%20para%20o%20meu%20neg%C3%B3cio.",
+   "obs": "Sticker de link para o WhatsApp posto à mão na app do Instagram."
+  },
+  {
    "id": "2026-12-29-1830-reel-impulsionar-nao-e-estrategia",
    "pasta": "2026-12-29-reel-impulsionar-nao-e-estrategia",
    "data": "2026-12-29",
@@ -31,6 +68,129 @@
    "imagens": [],
    "video": "https://change2u-pt.github.io/criativos/posts/2026-12-29-reel-impulsionar-nao-e-estrategia/reel.mp4",
    "aprovado_em": "2026-12-27T17:34:05.954Z"
+  },
+  {
+   "id": "2026-12-29-1900-story-repost-reel-impulsionar",
+   "pasta": "2026-12-29-story-repost-reel-impulsionar",
+   "data": "2026-12-29",
+   "hora": "19:00",
+   "fuso": "Europe/Lisbon",
+   "formato": "STORY",
+   "redes": "Instagram + Facebook",
+   "titulo": "Story: Repost do reel «Impulsionar posts não é estratégia»",
+   "legenda": "",
+   "imagens": [
+    "https://change2u-pt.github.io/criativos/posts/2026-12-29-story-repost-reel-impulsionar/1.jpg"
+   ],
+   "aprovado_em": "2026-12-27T16:52:26.646Z",
+   "sticker_link": "https://wa.me/351912025060?text=Ol%C3%A1!%20Quero%20o%20diagn%C3%B3stico%20gratuito%20de%2020%20minutos%20para%20o%20meu%20neg%C3%B3cio.",
+   "obs": "Sticker de link para o WhatsApp posto à mão na app do Instagram."
+  },
+  {
+   "id": "2026-12-30-0800-carrossel-5-fichas-agencia",
+   "pasta": "2026-12-30-carrossel-5-fichas-agencia",
+   "data": "2026-12-30",
+   "hora": "08:00",
+   "fuso": "Europe/Lisbon",
+   "formato": "CARROSSEL",
+   "redes": "Instagram + Facebook",
+   "titulo": "Pagas a agência e sabes o que foi feito? 5 fichas antes de renovar",
+   "legenda": "Pagas a uma agência e sabes o que foi feito? 🗂️\n\nAntes de renovares em janeiro, confirma estas 5 fichas:\n1. A conta de anúncios está em teu nome?\n2. Vês os números todos os meses?\n3. Sabes quanto custou cada cliente?\n4. Há fidelização?\n5. Quem responde quando pedem orçamento?\n\nNão é para trocares de agência. É para saberes o que estás a pagar.\n\nNa Change2u a conta é tua, os números ficam à vista e não há fidelização. Parceiros, só gestão de tráfego pago.\n\nManda mensagem no WhatsApp 912 025 060, diz o que vendes, a tua cidade e a tua maior dificuldade. Diagnóstico gratuito de 20 min.\n\nchange2u.pt · @change2u.gt\n\n#GestaoDeTrafego #NegociosLocais #MetaAds #change2u",
+   "imagens": [
+    "https://change2u-pt.github.io/criativos/posts/2026-12-30-carrossel-5-fichas-agencia/1.jpg",
+    "https://change2u-pt.github.io/criativos/posts/2026-12-30-carrossel-5-fichas-agencia/2.jpg",
+    "https://change2u-pt.github.io/criativos/posts/2026-12-30-carrossel-5-fichas-agencia/3.jpg",
+    "https://change2u-pt.github.io/criativos/posts/2026-12-30-carrossel-5-fichas-agencia/4.jpg",
+    "https://change2u-pt.github.io/criativos/posts/2026-12-30-carrossel-5-fichas-agencia/5.jpg",
+    "https://change2u-pt.github.io/criativos/posts/2026-12-30-carrossel-5-fichas-agencia/6.jpg",
+    "https://change2u-pt.github.io/criativos/posts/2026-12-30-carrossel-5-fichas-agencia/7.jpg"
+   ],
+   "aprovado_em": "2026-12-27T16:52:06.797Z"
+  },
+  {
+   "id": "2026-12-30-0830-story-bastidores-5-fichas",
+   "pasta": "2026-12-30-story-bastidores-5-fichas",
+   "data": "2026-12-30",
+   "hora": "08:30",
+   "fuso": "Europe/Lisbon",
+   "formato": "STORY",
+   "redes": "Instagram + Facebook",
+   "titulo": "Story: Bastidores do carrossel do dia",
+   "legenda": "",
+   "imagens": [
+    "https://change2u-pt.github.io/criativos/posts/2026-12-30-story-bastidores-5-fichas/1.jpg"
+   ],
+   "aprovado_em": "2026-12-27T16:52:44.414Z",
+   "sticker_link": "https://wa.me/351912025060?text=Ol%C3%A1!%20Quero%20o%20diagn%C3%B3stico%20gratuito%20de%2020%20minutos%20para%20o%20meu%20neg%C3%B3cio.",
+   "obs": "Sticker de link para o WhatsApp posto à mão na app do Instagram."
+  },
+  {
+   "id": "2026-12-31-1200-story-obrigado-2026",
+   "pasta": "2026-12-31-story-obrigado-2026",
+   "data": "2026-12-31",
+   "hora": "12:00",
+   "fuso": "Europe/Lisbon",
+   "formato": "STORY",
+   "redes": "Instagram + Facebook",
+   "titulo": "Story: Obrigado por 2026 (opcional)",
+   "legenda": "",
+   "imagens": [
+    "https://change2u-pt.github.io/criativos/posts/2026-12-31-story-obrigado-2026/1.jpg"
+   ],
+   "aprovado_em": "2026-12-27T16:52:07.983Z",
+   "sticker_link": "https://wa.me/351912025060?text=Ol%C3%A1!%20Quero%20o%20diagn%C3%B3stico%20gratuito%20de%2020%20minutos%20para%20o%20meu%20neg%C3%B3cio.",
+   "obs": "Sticker de link para o WhatsApp posto à mão na app do Instagram."
+  },
+  {
+   "id": "2027-01-01-1200-story-feliz-2027",
+   "pasta": "2027-01-01-story-feliz-2027",
+   "data": "2027-01-01",
+   "hora": "12:00",
+   "fuso": "Europe/Lisbon",
+   "formato": "STORY",
+   "redes": "Instagram + Facebook",
+   "titulo": "Story: Feliz 2027 (opcional)",
+   "legenda": "",
+   "imagens": [
+    "https://change2u-pt.github.io/criativos/posts/2027-01-01-story-feliz-2027/1.jpg"
+   ],
+   "aprovado_em": "2026-12-27T16:53:06.506Z",
+   "sticker_link": "https://wa.me/351912025060?text=Ol%C3%A1!%20Quero%20o%20diagn%C3%B3stico%20gratuito%20de%2020%20minutos%20para%20o%20meu%20neg%C3%B3cio.",
+   "obs": "Sticker de link para o WhatsApp posto à mão na app do Instagram."
+  },
+  {
+   "id": "2027-01-02-1100-story-sondagem-agencia",
+   "pasta": "2027-01-02-story-sondagem-agencia",
+   "data": "2027-01-02",
+   "hora": "11:00",
+   "fuso": "Europe/Lisbon",
+   "formato": "STORY",
+   "redes": "Instagram + Facebook",
+   "titulo": "Story: sondagem «Já pagaste a uma agência sem saber o que foi feito?»",
+   "legenda": "",
+   "imagens": [
+    "https://change2u-pt.github.io/criativos/posts/2027-01-02-story-sondagem-agencia/1.jpg"
+   ],
+   "aprovado_em": "2026-12-27T16:52:42.989Z",
+   "sticker_link": "https://wa.me/351912025060?text=Ol%C3%A1!%20Quero%20o%20diagn%C3%B3stico%20gratuito%20de%2020%20minutos%20para%20o%20meu%20neg%C3%B3cio.",
+   "obs": "Sticker de link para o WhatsApp posto à mão na app do Instagram. Sondagem Sim/Não também posta à mão."
+  },
+  {
+   "id": "2027-01-03-1200-story-resumo-da-semana",
+   "pasta": "2027-01-03-story-resumo-da-semana",
+   "data": "2027-01-03",
+   "hora": "12:00",
+   "fuso": "Europe/Lisbon",
+   "formato": "STORY",
+   "redes": "Instagram + Facebook",
+   "titulo": "Story: Repost da melhor peça da semana",
+   "legenda": "",
+   "imagens": [
+    "https://change2u-pt.github.io/criativos/posts/2027-01-03-story-resumo-da-semana/1.jpg"
+   ],
+   "aprovado_em": "2026-12-27T16:52:57.521Z",
+   "sticker_link": "https://wa.me/351912025060?text=Ol%C3%A1!%20Quero%20o%20diagn%C3%B3stico%20gratuito%20de%2020%20minutos%20para%20o%20meu%20neg%C3%B3cio.",
+   "obs": "Sticker de link para o WhatsApp posto à mão na app do Instagram."
   }
  ]
 }
