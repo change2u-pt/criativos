@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-28T12:22:41+00:00",
+ "atualizado_em": "2026-12-28T19:33:55+00:00",
  "conta_instagram": "@change2u.gt",
  "pagina_facebook_id": "1390310047493825",
  "nota": "Só posts aprovados pelo dono. Agendar cada um na data e hora indicadas (hora de Lisboa). Stories não levam legenda. Reels: usar o campo «video». Se houver «legenda_facebook», usar essa no Facebook e «legenda» no Instagram. «versao»: 2 = imagens trocadas a 27/12 à noite; substituir as que já estavam agendadas. «anuncios_pagos»: só para campanhas pagas; NÃO publicar nem agendar no perfil. «versao» 3 = reel com início novo (28/12): substituir o que já estava agendado.",
@@ -176,6 +176,21 @@
    "legenda_facebook": "Likes não pagam contas. 🧾\n\n842 likes, 63 comentários, 29 partilhas. Total na caixa: 0,00 €.*\nSabem bem, mas a renda não se paga com eles.\n\nTodos os meses, vê antes estes 3 números:\n1. Quantos pedidos chegaram.\n2. Quanto custou cada pedido.\n3. Quantos viraram clientes.\n\nÉ por aí que começamos, como teu parceiro em anúncios.\n\nManda mensagem no WhatsApp 912 025 060, diz o que vendes, a tua cidade e a tua maior dificuldade. Diagnóstico gratuito de 20 min.\n👉 https://wa.me/351912025060\n\n*Exemplo ilustrativo.\n\nchange2u.pt · @change2u.gt\n\n#GestaoDeTrafego #NegociosLocais #MetaAds #change2u"
   },
   {
+   "id": "2027-01-06-0900-story-aberto",
+   "pasta": "2027-01-06-story-aberto",
+   "data": "2027-01-06",
+   "hora": "09:00",
+   "fuso": "Europe/Lisbon",
+   "formato": "STORY",
+   "redes": "Instagram + Facebook",
+   "titulo": "Story: Abriste a porta. Quem está perto sabe?",
+   "legenda": "",
+   "imagens": [
+    "https://change2u-pt.github.io/criativos/posts/2027-01-06-story-aberto/1.jpg"
+   ],
+   "aprovado_em": "2026-12-28T19:33:55+00:00"
+  },
+  {
    "id": "2027-01-07-1830-reel-nunca-viu-a-conta",
    "pasta": "2027-01-07-reel-nunca-viu-a-conta",
    "data": "2027-01-07",
@@ -190,6 +205,36 @@
    "capa": "https://change2u-pt.github.io/criativos/posts/2027-01-07-reel-nunca-viu-a-conta/capa.jpg",
    "aprovado_em": "2026-12-28T10:47:02+00:00",
    "legenda_facebook": "Pagava todos os meses. Nunca viu a conta. 🔒\n\nPerguntava pelos resultados e a resposta era sempre a mesma: «Está tudo a correr bem.»\nAté ao dia em que pediu para ver.\n\nCom a conta aberta, vês quanto gastaste, quantas conversas chegaram e quanto custou cada uma.\n\nNa Change2u, a conta de anúncios é tua, os números ficam à vista e não há fidelização. Somos parceiros.\n\nManda mensagem no WhatsApp 912 025 060, diz o que vendes, a tua cidade e a tua maior dificuldade. Diagnóstico gratuito de 20 min.\n👉 https://wa.me/351912025060\n\n*História ilustrativa.\n\nchange2u.pt · @change2u.gt\n\n#GestaoDeTrafego #NegociosLocais #MetaAds #change2u"
+  },
+  {
+   "id": "2027-01-08-1900-story-fechado",
+   "pasta": "2027-01-08-story-fechado",
+   "data": "2027-01-08",
+   "hora": "19:00",
+   "fuso": "Europe/Lisbon",
+   "formato": "STORY",
+   "redes": "Instagram + Facebook",
+   "titulo": "Story: Loja fechada. O anúncio continua a gastar?",
+   "legenda": "",
+   "imagens": [
+    "https://change2u-pt.github.io/criativos/posts/2027-01-08-story-fechado/1.jpg"
+   ],
+   "aprovado_em": "2026-12-28T19:33:55+00:00"
+  },
+  {
+   "id": "2027-01-10-1200-story-whatsapp-aberto-fechado",
+   "pasta": "2027-01-10-story-whatsapp-aberto-fechado",
+   "data": "2027-01-10",
+   "hora": "12:00",
+   "fuso": "Europe/Lisbon",
+   "formato": "STORY",
+   "redes": "Instagram + Facebook",
+   "titulo": "Story: E o teu WhatsApp, está aberto ou fechado?",
+   "legenda": "",
+   "imagens": [
+    "https://change2u-pt.github.io/criativos/posts/2027-01-10-story-whatsapp-aberto-fechado/1.jpg"
+   ],
+   "aprovado_em": "2026-12-28T19:33:55+00:00"
   },
   {
    "id": "2027-01-11-1830-reel-cinco-segundos",
