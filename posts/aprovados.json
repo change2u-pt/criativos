@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-28T19:34:42+00:00",
+ "atualizado_em": "2027-01-02T14:45:46+00:00",
  "conta_instagram": "@change2u.gt",
  "pagina_facebook_id": "1390310047493825",
  "nota": "Só posts aprovados pelo dono. Agendar cada um na data e hora indicadas (hora de Lisboa). Stories não levam legenda. Reels: usar o campo «video». Se houver «legenda_facebook», usar essa no Facebook e «legenda» no Instagram. «versao»: 2 = imagens trocadas a 27/12 à noite; substituir as que já estavam agendadas. «anuncios_pagos»: só para campanhas pagas; NÃO publicar nem agendar no perfil. «versao» 3 = reel com início novo (28/12): substituir o que já estava agendado.",
@@ -396,13 +396,24 @@
    "fuso": "Europe/Lisbon",
    "orcamento_total_eur": 19.19,
    "redes": "Instagram + Facebook",
-   "legenda": "Zero mensagens no WhatsApp? Likes não pagam contas. Como parceira, a Change2u cria campanhas para quem compra e traz leads diretos para o teu WhatsApp. Diagnóstico gratuito de 20 minutos, sem compromisso. Manda mensagem ou fala connosco no WhatsApp: 912 025 060. change2u.pt @change2u.gt",
+   "legenda": "Zero mensagens no WhatsApp? Likes não pagam contas.\n\nEm 20 minutos, vemos contigo o que está a travar os pedidos no teu negócio. É gratuito e sem compromisso.\n\nToca no botão, deixa o teu contacto e ligamos-te. Como parceiros, sem fidelização.\n\nchange2u.pt · @change2u.gt",
    "video": "https://change2u-pt.github.io/criativos/posts/2027-01-05-anuncio-telejornal-whatsapp/reel.mp4",
    "capa": "https://change2u-pt.github.io/criativos/posts/2027-01-05-anuncio-telejornal-whatsapp/capa.jpg",
-   "nota": "28/12: vídeo com início novo (29 s); substitui o de 35 s e o reel-v11.mp4. 19,19 € é o total da campanha, não por dia. Não publicar no perfil sem nova aprovação do dono. Desde 28/12 a campanha tem 2 anúncios (este e a versão B), com os mesmos 19,19 € no total.",
+   "nota": "28/12: vídeo com início novo (29 s); substitui o de 35 s e o reel-v11.mp4. 19,19 € é o total da campanha, não por dia. Não publicar no perfil sem nova aprovação do dono. Desde 28/12 a campanha tem 2 anúncios (este e a versão B), com os mesmos 19,19 € no total. 2/01: texto novo e formulário aprovados pelo dono; substituem os anteriores. O vídeo não muda. Antes de ativar: enviar um contacto de teste e confirmar que chega ao CRM. Se ao fim de cerca de 10 € não houver nenhum contacto, pausar e avisar o dono.",
    "aprovado_em": "2026-12-28T10:47:02+00:00",
    "versao": 3,
-   "campanha": "telejornal-2027-01-05"
+   "campanha": "telejornal-2027-01-05",
+   "formulario": {
+    "titulo": "Diagnóstico gratuito de 20 minutos",
+    "campos": [
+     "Nome",
+     "Telemóvel",
+     "Que negócio tens?"
+    ],
+    "botao_do_anuncio": "Pedir orçamento ou Saber mais, conforme o que a Meta oferecer",
+    "mensagem_final": "Recebemos o teu pedido. Ligamos-te no próximo dia útil."
+   },
+   "legenda_aprovada_em": "2027-01-02T14:45:46+00:00"
   },
   {
    "id": "2027-01-05-anuncio-telejornal-versao-b",
@@ -416,13 +427,24 @@
    "fuso": "Europe/Lisbon",
    "orcamento_total_eur": 19.19,
    "redes": "Instagram + Facebook",
-   "legenda": "Zero mensagens no WhatsApp? Likes não pagam contas. Como parceira, a Change2u cria campanhas para quem compra e traz leads diretos para o teu WhatsApp. Diagnóstico gratuito de 20 minutos, sem compromisso. Manda mensagem ou fala connosco no WhatsApp: 912 025 060. change2u.pt @change2u.gt",
+   "legenda": "Zero mensagens no WhatsApp? Likes não pagam contas.\n\nEm 20 minutos, vemos contigo o que está a travar os pedidos no teu negócio. É gratuito e sem compromisso.\n\nToca no botão, deixa o teu contacto e ligamos-te. Como parceiros, sem fidelização.\n\nchange2u.pt · @change2u.gt",
    "video": "https://change2u-pt.github.io/criativos/posts/2027-01-05-anuncio-telejornal-versao-b/reel.mp4",
    "capa": "https://change2u-pt.github.io/criativos/posts/2027-01-05-anuncio-telejornal-versao-b/capa.jpg",
-   "nota": "2.º anúncio da MESMA campanha e do mesmo conjunto do «2027-01-05-anuncio-telejornal-whatsapp». Os 19,19 € são o total para os dois vídeos juntos, não para cada um. Só muda o início do vídeo. Não publicar no perfil.",
+   "nota": "2.º anúncio da MESMA campanha e do mesmo conjunto do «2027-01-05-anuncio-telejornal-whatsapp». Os 19,19 € são o total para os dois vídeos juntos, não para cada um. Só muda o início do vídeo. Não publicar no perfil. 2/01: texto novo e formulário aprovados pelo dono; substituem os anteriores. O vídeo não muda. Antes de ativar: enviar um contacto de teste e confirmar que chega ao CRM. Se ao fim de cerca de 10 € não houver nenhum contacto, pausar e avisar o dono.",
    "aprovado_em": "2026-12-28T11:27:04+00:00",
    "versao": 1,
-   "campanha": "telejornal-2027-01-05"
+   "campanha": "telejornal-2027-01-05",
+   "formulario": {
+    "titulo": "Diagnóstico gratuito de 20 minutos",
+    "campos": [
+     "Nome",
+     "Telemóvel",
+     "Que negócio tens?"
+    ],
+    "botao_do_anuncio": "Pedir orçamento ou Saber mais, conforme o que a Meta oferecer",
+    "mensagem_final": "Recebemos o teu pedido. Ligamos-te no próximo dia útil."
+   },
+   "legenda_aprovada_em": "2027-01-02T14:45:46+00:00"
   }
  ]
 }
